@@ -1,0 +1,109 @@
+﻿@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage
+
+<div class="col-lg-8">
+
+    @* Display Messages *@
+    <div id="messageContainer">
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success sent-message">
+                @TempData["Success"]
+            </div>
+        }
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger error-message">
+                @TempData["Error"]
+            </div>
+        }
+    </div>
+
+    @using (Html.BeginUmbracoForm("Submit", "ContactSurface", FormMethod.Post, new { id = "contactForm" }))
+    {
+        <div class="row gy-4">
+            <div class="col-md-6">
+                <input type="text" name="Name" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="col-md-6">
+                <input type="email" name="Email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="col-md-12">
+                <input type="text" name="Subject" class="form-control" placeholder="Subject" required>
+            </div>
+            <div class="col-md-12">
+                <textarea name="Message" class="form-control" rows="6" placeholder="Message" required></textarea>
+            </div>
+            <div class="col-md-12 text-center">
+                <div class="loading" style="display:none;">Loading...</div>
+                <div class="ajax-error-message alert alert-danger" style="display:none;"></div>
+                <div class="ajax-success-message alert alert-success" style="display:none;"></div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+        </div>
+    }
+
+</div>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault(); 
+
+        const form = this;
+        const formData = new FormData(form);
+        const loading = form.querySelector('.loading');
+        const errorDiv = form.querySelector('.ajax-error-message');
+        const successDiv = form.querySelector('.ajax-success-message');
+        const submitBtn = form.querySelector('button[type="submit"]');
+
+        // Show loading, hide messages
+        loading.style.display = 'block';
+        errorDiv.style.display = 'none';
+        successDiv.style.display = 'none';
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending...';
+
+        fetch(form.action, {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Server error');
+            }
+            return response.text();
+        })
+        .then(html => {
+            loading.style.display = 'none';
+
+            // Parse the response to extract TempData messages
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, 'text/html');
+            const successMsg = doc.querySelector('.sent-message');
+            const errorMsg = doc.querySelector('.error-message');
+
+            if (successMsg) {
+                successDiv.textContent = successMsg.textContent;
+                successDiv.style.display = 'block';
+                form.reset(); 
+            } else if (errorMsg) {
+                errorDiv.textContent = errorMsg.textContent;
+                errorDiv.style.display = 'block';
+            } else {
+                successDiv.textContent = 'Your message has been sent successfully. Thank you!';
+                successDiv.style.display = 'block';
+                form.reset();
+            }
+        })
+        .catch(error => {
+            loading.style.display = 'none';
+            console.error('Error:', error);
+            errorDiv.textContent = 'An error occurred. Please try again.';
+            errorDiv.style.display = 'block';
+        })
+        .finally(() => {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Send Message';
+        });
+    });
+</script>

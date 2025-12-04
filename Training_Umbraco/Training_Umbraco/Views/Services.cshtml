@@ -1,0 +1,97 @@
+﻿@using Umbraco.Cms.Web.Common.PublishedModels;
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<ContentModels.Services>
+@using ContentModels = Umbraco.Cms.Web.Common.PublishedModels;
+@{
+    Layout = "Master.cshtml";
+}
+
+
+<section id="services" class="services section light-background">
+
+    <!-- Section Title -->
+    <div class="container section-title">
+        <h2>@Model.Title</h2>
+        <p>@Model.SubTitle</p>
+    </div><!-- End Section Title -->
+
+    <div class="container">
+
+        <div class="row gy-4">
+            @if (Model.ServicesList != null)
+            {
+                <div>
+                    <input class="form-control" type="text" placeholder="search" id="search" />
+                </div>
+
+                @foreach (var service in Model.ServicesList)
+                {
+                    <div class="col-lg-4 col-md-6" data-aos-delay="100">
+                        <div class="service-item item-cyan position-relative">
+                            <div class="icon">
+
+                                @Html.Raw(service.Icon)
+
+                            </div>
+
+                            <a href="#" class="stretched-link">
+                                <h3>@service.Title</h3>
+                            </a>
+
+                            <p>@service.Description</p>
+                        </div>
+                    </div>
+                }
+            }
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+    $(document).ready(function () {
+
+       
+        fetch('/umbraco/surface/contactsurface/getallservices')
+            .then(res => res.json())
+            .then(data => renderServices(data));
+
+        
+        $("#search").on("keyup", function () {
+            let q = $(this).val();
+
+            if (q.length === 0) {
+                fetch('/umbraco/surface/contactsurface/getallservices')
+                    .then(res => res.json())
+                    .then(data => renderServices(data));
+                return;
+            }
+
+            fetch(`/umbraco/surface/contactsurface/searchservices?q=${q}`)
+                .then(res => res.json())
+                .then(data => renderServices(data));
+        });
+
+      
+        function renderServices(list) {
+            let container = $(".row.gy-4");
+            container.find(".col-lg-4").remove(); 
+
+            list.forEach(service => {
+                container.append(`
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-item item-cyan position-relative">
+                            <div class="icon">${service.icon}</div>
+                            <a href="#" class="stretched-link">
+                                <h3>${service.title}</h3>
+                            </a>
+                            <p>${service.description}</p>
+                        </div>
+                    </div>
+                `);
+            });
+        }
+    });
+</script>

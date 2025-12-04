@@ -1,0 +1,66 @@
+﻿@inherits Umbraco.Cms.Web.Common.Macros.PartialViewMacroPage
+
+@{
+    var home = Umbraco.ContentAtRoot()?.FirstOrDefault();
+    var team = home?.Children<Teams>()?.FirstOrDefault();
+    var member = team?.Children<TeamMember>()?.ToList();
+}
+<section id="team" class="team section light-background">
+
+    <div class="container section-title" data-aos="fade-up">
+        <h2>@team?.Title</h2>
+        <p>@team?.SubTitle</p>
+    </div>
+
+    <div class="container">
+
+        <div class="row gy-4">
+            @if (member != null)
+            {
+                foreach (var m in member)
+                {
+                    <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <img src="@m.Photo?.Url()" class="img-fluid" alt="">
+                                
+
+                                <div class="social">
+                                    @if (m.Twitter!=null)
+                                    {
+                                        <a href="@m.Twitter?.FirstOrDefault()?.Url" target="_blank"><i class="bi bi-twitter-x"></i></a>
+                                    }
+                                    @if (m.Facebook != null)
+                                    {
+                                        <a href="@m.Facebook?.FirstOrDefault()?.Url" target="_blank"><i class="bi bi-facebook"></i></a>
+                                    }
+                                    @if (m.Instagram != null)
+                                    {
+                                        <a href="@m.Instagram?.FirstOrDefault()?.Url" target="_blank"><i class="bi bi-instagram"></i></a>
+                                    }
+                                    @if (m.LinkedIn != null)
+                                    {
+                                        <a href="@m.LinkedIn?.FirstOrDefault()?.Url" target="_blank"><i class="bi bi-linkedin"></i></a>
+                                    }
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>@m.MemberName'</h4>
+                                <span>@m.Position</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                }
+            
+            }
+
+            else
+            {
+                <p>No Teams data available...</p>
+            }
+        </div>
+
+    </div>
+
+</section>

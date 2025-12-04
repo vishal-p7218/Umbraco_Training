@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vishal\\Projects\\Training_Umbraco\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\wwwroot\\app_plugins\\teams\\teams.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\wwwroot\\app_plugins\\teams\\teams.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\composers\\dashboardcomposer .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\composers\\dashboardcomposer .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\config\\dashboard.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\config\\dashboard.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\controllers\\teammemberdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\controllers\\teammemberdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\package.manifest||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\package.manifest||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\package.manifest||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\package.manifest||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\team-dashboard.controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\team-dashboard.controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|d:\\vishal\\projects\\training_umbraco\\training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\team-dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9997F7D8-3640-4C93-940A-F0CEE42C2C71}|Training_Umbraco\\Training_Umbraco.csproj|solutionrelative:training_umbraco\\wwwroot\\app_plugins\\teammemberdashboard\\team-dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "teams.html",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\Teams\\teams.html",
+              "RelativeDocumentMoniker": "Training_Umbraco\\wwwroot\\App_Plugins\\Teams\\teams.html",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\Teams\\teams.html",
+              "RelativeToolTip": "Training_Umbraco\\wwwroot\\App_Plugins\\Teams\\teams.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-04T09:22:06.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardComposer .cs",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Composers\\DashboardComposer .cs",
+              "RelativeDocumentMoniker": "Training_Umbraco\\Composers\\DashboardComposer .cs",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Composers\\DashboardComposer .cs",
+              "RelativeToolTip": "Training_Umbraco\\Composers\\DashboardComposer .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:57:44.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "package.manifest",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "RelativeDocumentMoniker": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "RelativeToolTip": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-12-04T05:43:51.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboard.json",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Config\\dashboard.json",
+              "RelativeDocumentMoniker": "Training_Umbraco\\Config\\dashboard.json",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Config\\dashboard.json",
+              "RelativeToolTip": "Training_Umbraco\\Config\\dashboard.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T05:43:27.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "package.manifest",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "RelativeDocumentMoniker": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "RelativeToolTip": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\package.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-12-04T05:41:50.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "team-dashboard.controller.js",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.controller.js",
+              "RelativeDocumentMoniker": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.controller.js",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.controller.js",
+              "RelativeToolTip": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.controller.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-04T05:41:34.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "team-dashboard.html",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.html",
+              "RelativeDocumentMoniker": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.html",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.html",
+              "RelativeToolTip": "Training_Umbraco\\wwwroot\\App_Plugins\\TeamMemberDashboard\\team-dashboard.html",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-04T05:41:17.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeamMemberDashboardController.cs",
+              "DocumentMoniker": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Controllers\\TeamMemberDashboardController.cs",
+              "RelativeDocumentMoniker": "Training_Umbraco\\Controllers\\TeamMemberDashboardController.cs",
+              "ToolTip": "D:\\Vishal\\Projects\\Training_Umbraco\\Training_Umbraco\\Controllers\\TeamMemberDashboardController.cs",
+              "RelativeToolTip": "Training_Umbraco\\Controllers\\TeamMemberDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:39:48.049Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 125,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

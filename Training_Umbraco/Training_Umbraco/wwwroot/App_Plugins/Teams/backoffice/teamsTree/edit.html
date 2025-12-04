@@ -1,0 +1,128 @@
+﻿<div ng-controller="Teams.EditController">
+    <umb-editor-view>
+        <umb-editor-header name="teamMember.name || 'Loading...'"
+                           name-locked="true"
+                           hide-alias="true"
+                           hide-icon="true"
+                           hide-description="true">
+        </umb-editor-header>
+
+        <umb-editor-container>
+            <div ng-if="loading" style="text-align: center; padding: 40px;">
+                <i class="icon icon-loading" style="font-size: 32px;"></i>
+                <p>Loading team member...</p>
+            </div>
+
+            <umb-box ng-if="!loading">
+                <umb-box-header title="Team Member Details"></umb-box-header>
+                <umb-box-content>
+                    <div class="form-group">
+                        <label class="control-label">Name *</label>
+                        <input type="text"
+                               class="form-control"
+                               ng-model="teamMember.name"
+                               placeholder="Enter team member name"
+                               required />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label">Position *</label>
+                        <input type="text"
+                               class="form-control"
+                               ng-model="teamMember.position"
+                               placeholder="Enter position/title"
+                               required />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label">Profile Image</label>
+                        <div ng-if="!teamMember.image">
+                            <button type="button"
+                                    class="btn btn-default"
+                                    ng-click="openMediaPicker()">
+                                <i class="icon-picture"></i> Select Image
+                            </button>
+                        </div>
+                        <div ng-if="teamMember.image" class="team-image-preview">
+                            <img ng-src="{{teamMember.image.url}}" alt="{{teamMember.name}}" style="max-width: 200px; max-height: 200px;" />
+                            <br />
+                            <button type="button"
+                                    class="btn btn-default btn-sm"
+                                    ng-click="openMediaPicker()"
+                                    style="margin-top: 10px; margin-right: 5px;">
+                                <i class="icon-picture"></i> Change Image
+                            </button>
+                            <button type="button"
+                                    class="btn btn-danger btn-sm"
+                                    ng-click="removeImage()"
+                                    style="margin-top: 10px;">
+                                <i class="icon-trash"></i> Remove Image
+                            </button>
+                        </div>
+                    </div>
+
+                    <hr />
+
+                    <h4>Social Media Links</h4>
+
+                    <div class="form-group">
+                        <label class="control-label">
+                            <i class="icon-instagram"></i> Instagram
+                        </label>
+                        <input type="url"
+                               class="form-control"
+                               ng-model="teamMember.instagram"
+                               placeholder="https://instagram.com/username" />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label">
+                            <i class="icon-facebook"></i> Facebook
+                        </label>
+                        <input type="url"
+                               class="form-control"
+                               ng-model="teamMember.facebook"
+                               placeholder="https://facebook.com/username" />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label">
+                            <i class="icon-linkedin"></i> LinkedIn
+                        </label>
+                        <input type="url"
+                               class="form-control"
+                               ng-model="teamMember.linkedIn"
+                               placeholder="https://linkedin.com/in/username" />
+                    </div>
+
+                    <div class="form-group">
+                        <label class="control-label">
+                            <i class="icon-twitter"></i> Twitter
+                        </label>
+                        <input type="url"
+                               class="form-control"
+                               ng-model="teamMember.twitter"
+                               placeholder="https://twitter.com/username" />
+                    </div>
+                </umb-box-content>
+            </umb-box>
+        </umb-editor-container>
+
+        <umb-editor-footer ng-if="!loading">
+            <umb-editor-footer-content-right>
+                <button type="button"
+                        class="btn btn-success"
+                        ng-click="save()"
+                        ng-disabled="!teamMember.name || !teamMember.position">
+                    <i class="icon-save"></i> Save & Publish
+                </button>
+            </umb-editor-footer-content-right>
+        </umb-editor-footer>
+    </umb-editor-view>
+
+    <umb-overlay ng-if="mediaPickerOverlay.show"
+                 model="mediaPickerOverlay"
+                 view="mediaPickerOverlay.view"
+                 position="right">
+    </umb-overlay>
+</div>

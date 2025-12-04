@@ -1,0 +1,23 @@
+﻿{
+  "javascript": [
+    "~/App_Plugins/Teams/backoffice/teams.controller.js",
+    "~/App_Plugins/Teams/backoffice/teams.resource.js"
+  ],
+  "css": [
+    "~/App_Plugins/Teams/backoffice/teams.css"
+  ],
+  "sections": [
+    {
+      "alias": "teams",
+      "name": "Teams"
+    }
+  ],
+  "dashboards": [
+    {
+      "alias": "teamsDashboard",
+      "view": "~/App_Plugins/Teams/backoffice/teamsTree/dashboard.html",
+      "sections": [ "teams" ],
+      "weight": -10
+    }
+  ]
+}

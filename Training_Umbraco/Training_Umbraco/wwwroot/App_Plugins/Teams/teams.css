@@ -1,0 +1,51 @@
+﻿.team-image-preview {
+    padding: 10px;
+    border: 1px solid #d9d9d9;
+    border-radius: 3px;
+    background: #f7f7f7;
+    display: inline-block;
+}
+
+    .team-image-preview img {
+        display: block;
+        border-radius: 3px;
+    }
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.control-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Dashboard Styles */
+.teams-dashboard .dashboard-actions {
+    margin-bottom: 20px;
+}
+
+.teams-table {
+    width: 100%;
+}
+
+    .teams-table td {
+        vertical-align: middle;
+    }
+
+    .teams-table .social-links a {
+        display: inline-block;
+        margin-right: 10px;
+        font-size: 18px;
+        color: #555;
+        text-decoration: none;
+    }
+
+        .teams-table .social-links a:hover {
+            color: #1b264f;
+        }
+
+    .teams-table .btn {
+        margin-right: 5px;
+    }

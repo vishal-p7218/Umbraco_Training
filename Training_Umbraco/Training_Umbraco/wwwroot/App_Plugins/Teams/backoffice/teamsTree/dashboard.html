@@ -1,0 +1,86 @@
+﻿<div ng-controller="Teams.DashboardController" class="teams-dashboard">
+    <umb-box>
+        <umb-box-header title="Team Members Management">
+            <umb-box-header-description>
+                Manage all team members from this dashboard
+            </umb-box-header-description>
+        </umb-box-header>
+        <umb-box-content>
+            <div class="dashboard-actions" style="margin-bottom: 20px;">
+                <a href="#/teams/teamsTree/edit/-1" class="btn btn-primary">
+                    <i class="icon-add"></i> Create New Team Member
+                </a>
+            </div>
+
+            <div ng-if="loading" style="text-align: center; padding: 40px;">
+                <i class="icon icon-loading" style="font-size: 32px;"></i>
+                <p>Loading team members...</p>
+            </div>
+
+            <div ng-if="!loading && teamMembers.length === 0" class="alert alert-info">
+                <i class="icon-info"></i> No team members found. Click "Create New Team Member" to add your first team member.
+            </div>
+
+            <div ng-if="!loading && teamMembers.length > 0">
+                <table class="table table-striped teams-table">
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>Name</th>
+                            <th>Position</th>
+                            <th>Social Media</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr ng-repeat="member in teamMembers">
+                            <td>
+                                <img ng-if="member.image"
+                                     ng-src="{{member.image.url}}"
+                                     alt="{{member.name}}"
+                                     style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;" />
+                                <span ng-if="!member.image" class="text-muted">
+                                    <i class="icon-user" style="font-size: 32px;"></i>
+                                </span>
+                            </td>
+                            <td>
+                                <strong>{{member.name}}</strong>
+                            </td>
+                            <td>{{member.position}}</td>
+                            <td>
+                                <span class="social-links">
+                                    <a ng-if="member.instagram" href="{{member.instagram}}" target="_blank" title="Instagram">
+                                        <i class="icon-instagram"></i>
+                                    </a>
+                                    <a ng-if="member.facebook" href="{{member.facebook}}" target="_blank" title="Facebook">
+                                        <i class="icon-facebook"></i>
+                                    </a>
+                                    <a ng-if="member.linkedIn" href="{{member.linkedIn}}" target="_blank" title="LinkedIn">
+                                        <i class="icon-linkedin"></i>
+                                    </a>
+                                    <a ng-if="member.twitter" href="{{member.twitter}}" target="_blank" title="Twitter">
+                                        <i class="icon-twitter"></i>
+                                    </a>
+                                    <span ng-if="!member.instagram && !member.facebook && !member.linkedIn && !member.twitter" class="text-muted">
+                                        No links
+                                    </span>
+                                </span>
+                            </td>
+                            <td>
+                                <a href="#/teams/teamsTree/edit/{{member.id}}" class="btn btn-sm btn-default" title="Edit">
+                                    <i class="icon-edit"></i> Edit
+                                </a>
+                                <button type="button"
+                                        class="btn btn-sm btn-danger"
+                                        ng-click="deleteMember(member)"
+                                        title="Delete">
+                                    <i class="icon-trash"></i> Delete
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </umb-box-content>
+    </umb-box>
+</div>

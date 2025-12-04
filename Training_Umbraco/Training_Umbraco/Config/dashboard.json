@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/umbraco-dashboard.json",
+  "sections": [
+    {
+      "alias": "teamMemberDashboard",
+      "name": "Team Members",
+      "icon": "icon-users",
+      "view": "/App_Plugins/TeamMemberDashboard/team-dashboard.html",
+      "areas": [ "content" ],
+      "weight": -10
+    }
+  ]
+}

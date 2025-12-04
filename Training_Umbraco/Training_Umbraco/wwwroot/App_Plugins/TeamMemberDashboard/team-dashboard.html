@@ -1,0 +1,71 @@
+﻿<div ng-controller="TeamMemberDashboardController">
+    <umb-box>
+        <umb-box-header title="Add Team Member"></umb-box-header>
+        <umb-box-content>
+            <form name="teamMemberForm" novalidate>
+                <umb-control-group label="Name" required="true">
+                    <input type="text"
+                           ng-model="model.name"
+                           class="umb-editor"
+                           required />
+                </umb-control-group>
+
+                <umb-control-group label="Position" required="true">
+                    <input type="text"
+                           ng-model="model.position"
+                           class="umb-editor"
+                           required />
+                </umb-control-group>
+
+                <umb-control-group label="Image">
+                    <input type="file"
+                           id="imageUpload"
+                           accept="image/*"
+                           file-model="model.image" />
+                </umb-control-group>
+
+                <umb-control-group label="Facebook">
+                    <input type="url"
+                           ng-model="model.facebook"
+                           class="umb-editor"
+                           placeholder="https://facebook.com/..." />
+                </umb-control-group>
+
+                <umb-control-group label="Twitter">
+                    <input type="url"
+                           ng-model="model.twitter"
+                           class="umb-editor"
+                           placeholder="https://twitter.com/..." />
+                </umb-control-group>
+
+                <umb-control-group label="LinkedIn">
+                    <input type="url"
+                           ng-model="model.linkedin"
+                           class="umb-editor"
+                           placeholder="https://linkedin.com/in/..." />
+                </umb-control-group>
+
+                <umb-control-group label="Instagram">
+                    <input type="url"
+                           ng-model="model.instagram"
+                           class="umb-editor"
+                           placeholder="https://instagram.com/..." />
+                </umb-control-group>
+
+                <umb-control-group>
+                    <button type="button"
+                            class="btn btn-primary"
+                            ng-click="saveTeamMember()"
+                            ng-disabled="teamMemberForm.$invalid || saving">
+                        <span ng-if="!saving">Save</span>
+                        <span ng-if="saving">Saving...</span>
+                    </button>
+                </umb-control-group>
+
+                <div ng-if="message" class="alert" ng-class="{'alert-success': messageType === 'success', 'alert-danger': messageType === 'error'}">
+                    {{message}}
+                </div>
+            </form>
+        </umb-box-content>
+    </umb-box>
+</div>
