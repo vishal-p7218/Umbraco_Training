@@ -16,7 +16,7 @@
 
     <div class="container">
 
-        <div class="row gy-4">
+        <div class="row gy-4 services-list">
             @if (Model.ServicesList != null)
             {
                 <div>
@@ -76,7 +76,7 @@
 
       
         function renderServices(list) {
-            let container = $(".row.gy-4");
+            let container = $(".services-list");
             container.find(".col-lg-4").remove(); 
 
             list.forEach(service => {
